@@ -5,7 +5,7 @@ Questo script gestisce tutta la parte logica del gioco. Si occupa di eseguire fe
 - theCorrectAnswer: variabile che tiene salvata la risposta corretta, data una domanda
 - unsplashApiKey: chiave per l'API di Unsplash (**so benissimo che non è una buona pratica salvare le chiavi in pubblico, ma non ho trovato nessuna API che facesse lo stesso servizio al livello di Unsplash**)
 
-- image: 
+- image: immagine che viene visualizzata durante la partita
 - text: 
 - btnNextQuestion: 
 - btnCheckQuestion: 
