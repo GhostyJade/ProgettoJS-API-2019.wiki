@@ -16,6 +16,7 @@ It's the responsable to fetch images from [Unsplash](https://unsplash.com) and q
 - result:
 - masterContainer:
 - subContainer:
+- onscreenScore:
 
 - score:
 - currentQuestion:
