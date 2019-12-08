@@ -13,6 +13,7 @@ Questo script gestisce tutta la parte logica del gioco. Si occupa di eseguire fe
 - result:
 - masterContainer:
 - subContainer:
+- onscreenScore:
 
 - score:
 - currentQuestion:
