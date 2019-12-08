@@ -1,0 +1,1 @@
+Questo script gestisce tutta la parte logica del gioco. Si occupa di eseguire fetch di immagini da [Unsplash](https://unsplash.com) e di domande da [Open trivia db](https://opentdb.com/)
